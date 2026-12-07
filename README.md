@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Shipping & Delivery Analysis
 
-**Video Presentation:** PASTE YOUR YOUTUBE LINK HERE
+**Video Presentation:** https://youtu.be/etwWWSZA6KA
 
 **Author:** Aliyah
 
